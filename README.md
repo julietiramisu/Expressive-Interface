@@ -2,9 +2,6 @@
  
 An experimental, interaction-driven web interface for the **Expressive Interfaces** assignment. *Running Deadlines* puts you on the desktop of a stressed-out university student during finals week: four deadlines, a running timer, and a frame that keeps closing in on you.
  
-**Live site:** https://julietiramisu.github.io/Expressive-Interface/
-**Repository:** https://github.com/julietiramisu/Expressive-Interface
- 
 ## Concept
  
 The interface doesn't describe stress, it makes you feel it. Time and behaviour change the space around you: the frame squeezes inward as the pressure phases advance, and you can only reach the end by handling all four tasks.
