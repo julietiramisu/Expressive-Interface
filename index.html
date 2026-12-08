@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#a9d8f6" />
+    <title>Finals week</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="desktop" id="desktop" data-phase="open">
+      <header class="menubar">
+        <div class="menu-left">
+          <span class="os-mark">𝜗ৎ</span>
+          <span class="menu-name">desktop</span>
+          <span class="menu-item">File</span>
+          <span class="menu-item">Edit</span>
+          <span class="menu-item">View</span>
+        </div>
+        <div class="menu-right">
+          <span>FINALS WEEK</span>
+          <span class="wifi-mark">✿</span>
+          <span>MONDAY, 9:41 AM</span>
+        </div>
+      </header>
+
+      <aside class="desktop-icons" aria-label="Desktop apps">
+        <button class="desktop-icon" type="button" data-app="Weather" data-message="Weather says: it's a beautiful day!" aria-label="Weather app">
+          <img src="images/weather app icon.jpg" alt="" />
+          <span>weather</span>
+        </button>
+        <button class="desktop-icon" type="button" data-app="Notes" data-message="Notes says: start first." aria-label="Notes app">
+          <img src="images/sparkle app icon.jpg" alt="" />
+          <span>notes</span>
+        </button>
+        <button class="desktop-icon" type="button" data-app="Mail" data-message="Mail says: this can wait until you finish your assignments." aria-label="Mail app">
+          <img src="images/paperplane app icon.jpg" alt="" />
+          <span>mail</span>
+        </button>
+        <button class="desktop-icon" type="button" data-app="Games" data-message="Games says: take a break and have some fun!" aria-label="Games app">
+          <img src="images/game app icon.jpg" alt="" />
+          <span>games</span>
+        </button>
+      </aside>
+
+      <section class="intro-window window" id="intro-window" aria-labelledby="intro-title">
+        <div class="window-bar">
+          <span class="window-dots"><i></i><i></i><i></i></span>
+          <span>finals-week.ca</span>
+          <span class="bar-spacer"></span>
+        </div>
+        <div class="intro-content">
+          <p class="tiny-label"><span class="status-dot"></span> STRESSED OUT STUDENT. FOUR THINGS TO DO.</p>
+          <h1 id="intro-title">Finals week<br />is here.</h1>
+          <p>There are four deadlines on your to-do list. Finish them before the time runs out!</p>
+          <button class="pixel-button" id="start" type="button">Start the timer</button>
+          <p class="intro-note">Hold the tasks to see what do you need to do</p>
+        </div>
+      </section>
+
+      <section class="deadline-window window" id="deadline-window" aria-label="Finals week deadlines" hidden>
+        <div class="window-bar">
+          <span class="window-dots"><i></i><i></i><i></i></span>
+          <span>todolist.ca</span>
+          <span class="window-state" id="window-state">Daily Tasks</span>
+        </div>
+        <div class="deadline-heading">
+          <div class="heading-copy">
+            <p class="tiny-label" id="phase-label">FINALS WEEK | MONDAY</p>
+            <h2 id="deadline-title">To Do List<br /><em>Need to finish ASAP.</em></h2>
+          </div>
+          <div class="countdown" aria-live="polite">
+            <span class="countdown-label"><b>TIME LEFT</b></span>
+            <strong id="clock">00:45</strong>
+            <span class="clock-caption" id="clock-caption">don't panic, just do one at a time</span>
+          </div>
+        </div>
+        <div class="pressure-line"><span id="pressure-fill"></span></div>
+        <p class="task-task" id="task-task">Complete the tasks.</p>
+        <div class="task-list" id="task-list">
+          <article class="task-card" data-task="essay">
+            <div class="task-top">
+              <span class="task-number">01</span>
+              <div class="task-heading"><h3>CCT324 essay</h3><span>due 11:59 AM</span></div>
+              <span class="task-status">WAITING</span>
+            </div>
+            <button class="hold-reveal" type="button" aria-label="Hold to reveal the task for CCT324 essay">
+              <span class="hold-label">Hold to see the task</span>
+              <span class="hold-track"><i></i></span>
+            </button>
+            <p class="task-detail">Add two more citations and fix your last argument again.</p>
+            <div class="task-actions">
+              <span class="task-feedback">Write the conclusion.</span>
+              <button class="task-done" type="button" hidden>Mark handled <span>✓</span></button>
+            </div>
+          </article>
+          <article class="task-card" data-task="biology">
+            <div class="task-top">
+              <span class="task-number">02</span>
+              <div class="task-heading"><h3>Finance review</h3><span>due 3:00 PM</span></div>
+              <span class="task-status">WAITING</span>
+            </div>
+            <button class="hold-reveal" type="button" aria-label="Hold to reveal the task for Finance review">
+              <span class="hold-label">Hold to see the task</span>
+              <span class="hold-track"><i></i></span>
+            </button>
+            <p class="task-detail">Review the Excel sheet again, practice Chapter 9 problems.</p>
+            <div class="task-actions">
+              <span class="task-feedback">One chapter left.</span>
+              <button class="task-done" type="button" hidden>Mark handled <span>✓</span></button>
+            </div>
+          </article>
+          <article class="task-card" data-task="email">
+            <div class="task-top">
+              <span class="task-number">03</span>
+              <div class="task-heading"><h3>Email your professor</h3><span>due Tuesday</span></div>
+              <span class="task-status">WAITING</span>
+            </div>
+            <button class="hold-reveal" type="button" aria-label="Hold to reveal the task for Email your professor">
+              <span class="hold-label">Hold to see the task</span>
+              <span class="hold-track"><i></i></span>
+            </button>
+            <p class="task-detail">Your email is done. Attach your Cover Letter.</p>
+            <div class="task-actions">
+              <span class="task-feedback">Keep the email straighforward.</span>
+              <button class="task-done" type="button" hidden>Mark handled <span>✓</span></button>
+            </div>
+          </article>
+          <article class="task-card" data-task="slides">
+            <div class="task-top">
+              <span class="task-number">04</span>
+              <div class="task-heading"><h3>Group presentation</h3><span>due 11:59 AM</span></div>
+              <span class="task-status">WAITING</span>
+            </div>
+            <button class="hold-reveal" type="button" aria-label="Hold to reveal the task for Group presentation">
+              <span class="hold-label">Hold to see the task</span>
+              <span class="hold-track"><i></i></span>
+            </button>
+            <p class="task-detail">Add more bullet points to the Recommendations slide.</p>
+            <div class="task-actions">
+              <span class="task-feedback">Practice in front of the mirror.</span>
+              <button class="task-done" type="button" hidden>Mark handled <span>✓</span></button>
+            </div>
+          </article>
+        </div>
+        <footer class="deadline-footer">
+          <div class="done-counter"><span id="done-count">0</span><span>of 4 handled</span><i class="done-track"><b id="done-fill"></b></i></div>
+          <button class="push-button" id="push-button" type="button" aria-label="Press and hold to push the walls back">
+            <span class="push-icon">↔</span>
+            <span class="push-copy"><strong>Hold to push back</strong><small>I can't breathe</small></span>
+            <span class="push-meter"><i></i></span>
+          </button>
+        </footer>
+      </section>
+
+      <section class="release-window window" id="release-window" aria-labelledby="release-title" hidden>
+        <div class="window-bar">
+          <span class="window-dots"><i></i><i></i><i></i></span>
+          <span>you.are.enough</span>
+          <span class="bar-spacer"></span>
+        </div>
+        <div class="release-content">
+          <div class="release-mark" aria-hidden="true">✿</div>
+          <p class="tiny-label">MESSAGE TO: STRESSED OUT UNI STUDENT</p>
+          <h2 id="release-title">Look how well<br /><em>you handled the deadlines.</em></h2>
+          <p>Well done! You have completed four tasks, and you still have so much free time left! Treat yourself an ice cream. Good luck, I love you.</p>
+          <button class="pixel-button" id="restart" type="button">Play again</button>
+        </div>
+      </section>
+
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+      <div class="desktop-caption" id="desktop-caption">STRESSED OUT UNI STUDENT'S DESKTOP</div>
+    </main>
+  </body>
+</html>
