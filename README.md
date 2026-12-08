@@ -31,7 +31,7 @@ The interface doesn't describe stress, it makes you feel it. Time and behaviour 
 - **Timer-driven phases:** background changes from 1 → 2 → 3, then back to 1 after the last task.
 - **Responsive layout.**
 
-## Assignment Requirements
+## Project Requirements
 
 - **4-6 interface states:** 5 states (home, three pressure phases, finale)
 - **3+ dynamic behaviours:** timer-driven phases, squeezing frame, task-state tracking
@@ -41,8 +41,15 @@ The interface doesn't describe stress, it makes you feel it. Time and behaviour 
 
 ## Built With
 
-HTML, CSS, and vanilla JavaScript. Hosted on GitHub Pages.
+HTML, CSS, and JavaScript. Hosted on GitHub Pages.
 
 ## Credits
 
-App icons and background photos are from Pinterest: <!-- paste Pinterest links here -->
+App icons and background photos are from Pinterest: 
+- **Home background:** https://www.pinterest.com/pin/786863366114456654/
+- **Pink background:** https://www.pinterest.com/pin/755690012519181616/
+- **Blue background:** https://www.pinterest.com/pin/616782111512568393/
+- **Weather icon:** https://www.pinterest.com/pin/321303754693457053/
+- **Notes icon:** https://www.pinterest.com/pin/917045542896587499/
+- **Mail icon:** https://www.pinterest.com/pin/1063975480729329053/
+- **Games icon:** https://www.pinterest.com/pin/243475923600347277/
